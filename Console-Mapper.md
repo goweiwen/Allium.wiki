@@ -15,7 +15,7 @@ If no file extensions match (e.g. .zip), Allium will look at the parent folder's
 If the folder name matches a known system's short name (e.g. `GBA`, `SFC`), or the folder contains a bracket with a known short name (e.g. `Game Boy Advance (GBA)`, `Super Famicom (SFC)`), Allium will launch using the specified RetroArch core.
 
 ## Custom cores
-Currently, Allium does not support changing cores from within the launcher. If you wish to change the default cores, you can change `.allium/consoles.toml`.
+Currently, Allium does not support changing cores from within the launcher. If you wish to change the default cores, you can change `.allium/config/consoles.toml`.
 
 For example, to change GBA games to launch using `mgba` instead of `gpsp`:
 ```diff
@@ -48,4 +48,4 @@ exec ./sm64.us.f3dex2e
 ```
 
 # Default Systems
-The list of file extensions and their respective default cores can be found at [.allium/consoles.toml](https://github.com/goweiwen/Allium/blob/main/assets/root/.allium/consoles.toml) on your SD card.
+The list of file extensions and their respective default cores can be found at [.allium/consoles.toml](https://github.com/goweiwen/Allium/blob/main/assets/root/.allium/config/consoles.toml) on your SD card.
