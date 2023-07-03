@@ -1,0 +1,10 @@
+Allium uses [fluent](https://projectfluent.org/) for localization.
+
+The locale files can be found at [.allium/locales](https://github.com/goweiwen/Allium/tree/main/assets/root/.allium/locales).
+
+## Adding a new language
+
+1. Copy the `en-US` folder at [.allium/locales](https://github.com/goweiwen/Allium/tree/main/assets/root/.allium/locales) into a new folder matching the language code of the new language.
+2. Translate the keys using [fluent](https://projectfluent.org/fluent/guide/).
+3. (Optionally) Test your new language on [the playground](https://projectfluent.org/play/).
+4. [Create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) with your changes.
