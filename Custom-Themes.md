@@ -1,0 +1,1 @@
+- Wallpaper can be added by adding the path to `.allium/state/stylesheet.json` (e.g. "wallpaper": "/mnt/SDCARD/Wallpapers/wallpaper.png"). You have to lower the theme's background color transparency (e.g. to #00000000) to see the wallpaper
