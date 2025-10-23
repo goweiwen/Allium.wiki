@@ -50,4 +50,4 @@ exec ./sm64.us.f3dex2e
 ```
 
 # Default Systems
-The list of file extensions and their respective default cores can be found at [.allium/consoles.toml](https://github.com/goweiwen/Allium/blob/main/assets/root/.allium/config/consoles.toml) on your SD card.
+The list of file extensions and their respective default cores can be found [here](https://github.com/goweiwen/Allium/wiki/Roms-Folder-Chart) on your SD card.
